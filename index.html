@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kink Rules: Habits, Rules and Rewards for BDSM Couples</title>
+  <meta name="description" content="The D/s habit tracker for kinky couples. Set rules and habits, earn points and rewards, hand out punishments and sign your contract in gold. Use it right in your browser. Adults only.">
+  <link rel="canonical" href="https://kinkrules.com/">
+  <meta name="rating" content="mature">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kink Rules">
+  <meta property="og:title" content="Kink Rules">
+  <meta property="og:description" content="Habits, rules and rewards for kinky couples. In your browser and on your phone.">
+  <meta property="og:url" content="https://kinkrules.com/">
+  <meta property="og:image" content="https://kinkrules.com/icons/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rules">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #0b0b0c; color: #d9d2c8; font: 17px/1.5 system-ui, sans-serif; }
+    #wait { z-index: -1; position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+    #wait img { width: 168px; height: 168px; animation: glow 1.8s ease-in-out infinite alternate; }
+    #wait h1 { font: 600 30px/1.2 Georgia, serif; letter-spacing: 1px; margin: 14px 0 4px; color: #efe8dc; }
+    #wait h1 span { color: #c7263f; }
+    #wait p { margin: 4px 0; max-width: 420px; color: #a39a8e; }
+    a { color: #e8b85a; }
+    @keyframes glow { from { opacity: .72 } to { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { #wait img { animation: none } }
+  </style>
+</head>
+<body>
+  <div id="wait">
+    <img src="icons/seal.png" alt="" width="168" height="168">
+    <h1>Kink <span>Rules</span></h1>
+    <p>Habits, rules and rewards for kinky couples</p>
+    <p>A D/s habit tracker for two or three: points and streaks, rewards and punishments, a lock timer, and a contract you sign in gold. For adults.</p>
+    <noscript><p>Kink Rules needs JavaScript to run.</p><p><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p></noscript>
+  </div>
+  <script>
+    addEventListener('flutter-first-frame', function () { document.getElementById('wait').setAttribute('aria-hidden', 'true'); });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
