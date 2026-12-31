@@ -138133,7 +138133,7 @@ if(a0.length===0)a0="You"
 s=c.e
 r=B.e.du(s.a.a)
 if(r.length===0)r="Partner"
-q=A.ec(A.boM("assets/brand/seal.png",B.d_,168,"Kink Rules emblem",168),b,b)
+q=A.ec(A.boM("assets/brand/emblem.png",B.d_,168,"Kink Rules emblem",168),b,b)
 p=c.w?"HABITS AND RULES FOR YOU":"HABITS AND RULES FOR COUPLES"
 p=A.ec(A.Bf(B.R,A.N(p,1,b,A.fb(13,B.E,1.1,4.5,500),b),B.cH),b,b)
 o=c.w?"Choose your habits. Earn points, rewards and, now and then, a forfeit.":"One of you sets the habits. The other earns points, rewards and, now and then, a forfeit."
